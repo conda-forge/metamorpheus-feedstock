@@ -1,4 +1,4 @@
-{% set version = "1.1.16" %}
+{% set version = "1.1.17" %}
 
 package:
   name: metamorpheus
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/smith-chem-wisc/MetaMorpheus/releases/download/{{ version }}/MetaMorpheus_CommandLine.zip
-  sha256: 4efe643cff11859671cb6bb4c10f47dfcdb88c594a74745ba3878ca8a6aae100
+  sha256: 3ba8f56cc1eeab4f66a77472eb76c9e7c3c151b4f331ebb258b51d95c4917983
 
 build:
   number: 0
